@@ -69,7 +69,7 @@
                 "open_issues": 15,
                 "owner": "obss",
                 "repo": "sahi",
-                "stars": 5608,
+                "stars": 5609,
                 "topics": [
                   "coco",
                   "computer-vision",
@@ -158,7 +158,7 @@
                 "open_issues": 44,
                 "owner": "tusen-ai",
                 "repo": "simpledet",
-                "stars": 3089,
+                "stars": 3090,
                 "topics": [
                   "instance-segmentation",
                   "mxnet",
@@ -294,7 +294,7 @@
                 "open_issues": 50,
                 "owner": "zhaoweicai",
                 "repo": "cascade-rcnn",
-                "stars": 1062,
+                "stars": 1063,
                 "topics": [
                   "object-detection"
                 ]
@@ -1057,7 +1057,7 @@
             "open_issues": 51,
             "owner": "VisDrone",
             "repo": "VisDrone-Dataset",
-            "stars": 2656,
+            "stars": 2657,
             "topics": []
           },
           "first_seen": "2026-08-29T00:03:07.031Z"
@@ -1171,7 +1171,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-20T22:16:58.132Z",
+    "last_updated": "2026-11-21T20:57:53.311Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶 A curated list of Tiny Object Detection papers and related resources.",
