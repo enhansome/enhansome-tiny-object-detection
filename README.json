@@ -21,7 +21,7 @@
                 "open_issues": 255,
                 "owner": "facebookresearch",
                 "repo": "detr",
-                "stars": 15344,
+                "stars": 15346,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:03:07.031Z"
@@ -65,11 +65,11 @@
                 "id": 334412452,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-01T01:43:33Z",
-                "open_issues": 15,
+                "last_commit": "2026-11-24T00:43:52Z",
+                "open_issues": 0,
                 "owner": "obss",
                 "repo": "sahi",
-                "stars": 5611,
+                "stars": 5615,
                 "topics": [
                   "coco",
                   "computer-vision",
@@ -1057,7 +1057,7 @@
             "open_issues": 51,
             "owner": "VisDrone",
             "repo": "VisDrone-Dataset",
-            "stars": 2659,
+            "stars": 2660,
             "topics": []
           },
           "first_seen": "2026-08-29T00:03:07.031Z"
@@ -1171,7 +1171,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T21:07:58.257Z",
+    "last_updated": "2026-11-24T02:26:25.598Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶 A curated list of Tiny Object Detection papers and related resources.",
