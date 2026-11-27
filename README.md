@@ -30,11 +30,11 @@ A curated list of `Tiny Object Detection` papers and related resources.
   * Mingxing Tan, Ruoming Pang, Quoc V. Le ***CVPR 2020***
 * **Slicing Aided Hyper Inference and Fine-tuning for Small Object Detection** [\[Paper\]](https://arxiv.org/abs/2202.06934) [\[Code\]](https://github.com/obss/sahi) ⭐ 5,619 | 🐛 2 | 🌐 Python | 📅 2026-11-26 [\[Benchmark\]](https://github.com/fcakyon/small-object-detection-benchmark) ⭐ 203 | 🐛 0 | 🌐 Python | 📅 2025-01-17
   * Fatih Cagatay Akyon, Sinan Onur Altinuc, Alptekin Temizel ***ICIP 2022***
-* **Deformable Convolutional Networks** [\[Paper\]](https://arxiv.org/abs/1703.06211) [\[Code\]](https://github.com/msracver/Deformable-ConvNets) ⭐ 4,121 | 🐛 159 | 🌐 Python | 📅 2021-09-27
+* **Deformable Convolutional Networks** [\[Paper\]](https://arxiv.org/abs/1703.06211) [\[Code\]](https://github.com/msracver/Deformable-ConvNets) ⭐ 4,120 | 🐛 159 | 🌐 Python | 📅 2021-09-27
   * Jifeng Dai, Haozhi Qi, Yuwen Xiong, Yi Li, Guodong Zhang, Han Hu, Yichen Wei ***ICCV 2017***
 * **YOLOv3: An Incremental Improvement** [\[Paper\]](https://arxiv.org/abs/1804.02767) [\[Project\]](https://pjreddie.com/darknet/yolo/) [\[Code\]](https://github.com/ayooshkathuria/pytorch-yolo-v3) ⭐ 3,314 | 🐛 112 | 🌐 Python | 📅 2024-01-16
   * Joseph Redmon, Ali Farhadi ***arXiv 2018***
-* **Scale-Aware Trident Networks for Object Detection** [\[Paper\]](https://arxiv.org/abs/1901.01892) [\[Code\]](https://github.com/TuSimple/simpledet/tree/master/models/tridentnet) ⭐ 3,090 | 🐛 44 | 🌐 Python | 📅 2021-09-23
+* **Scale-Aware Trident Networks for Object Detection** [\[Paper\]](https://arxiv.org/abs/1901.01892) [\[Code\]](https://github.com/TuSimple/simpledet/tree/master/models/tridentnet) ⭐ 3,088 | 🐛 44 | 🌐 Python | 📅 2021-09-23
   * Yanghao Li, Yuntao Chen, Naiyan Wang, Zhaoxiang Zhang ***ICCV 2019***
 * **SNIPER: Efficient Multi-Scale Training** [\[Paper\]](https://arxiv.org/abs/1805.09300) [\[Code\]](https://github.com/MahyarNajibi/SNIPER) ⭐ 2,691 | 🐛 115 | 🌐 Python | 📅 2021-08-22
   * Bharat Singh, Mahyar Najibi, Larry S. Davis ***NeurIPS 2018***
@@ -242,7 +242,7 @@ A curated list of `Tiny Object Detection` papers and related resources.
   * Licheng Jiao, Fan Zhang, Fang Liu, Shuyuan Yang, Lingling Li, Zhixi Feng, Rong Qu ***IEEE Access 2019***
 * **Recent Advances in Deep Learning for Object Detection** [\[Paper\]](https://arxiv.org/abs/1908.03673)
   * Xiongwei Wu, Doyen Sahoo, Steven C.H. Hoi ***CoRR 2019***
-* **Imbalance Problems in Object Detection: A Review** [\[Paper\]](https://arxiv.org/abs/1909.00169) [\[Project\]](https://github.com/kemaloksuz/ObjectDetectionImbalance) ⭐ 1,127 | 🐛 3 | 📅 2021-07-29
+* **Imbalance Problems in Object Detection: A Review** [\[Paper\]](https://arxiv.org/abs/1909.00169) [\[Project\]](https://github.com/kemaloksuz/ObjectDetectionImbalance) ⭐ 1,126 | 🐛 3 | 📅 2021-07-29
   * Kemal Oksuz, Baris Can Cam, Sinan Kalkan, Emre Akbas ***TPAMI 2020***
 * **Object Detection in 20 Years: A Survey** [\[Paper\]](https://arxiv.org/abs/1905.05055)
   * Zhengxia Zou, Zhenwei Shi, Yuhong Guo, Jieping Ye ***submitted to TPAMI 2019***
@@ -260,4 +260,4 @@ A curated list of `Tiny Object Detection` papers and related resources.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
