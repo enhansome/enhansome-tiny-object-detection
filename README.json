@@ -42,7 +42,7 @@
                 "open_issues": 157,
                 "owner": "google",
                 "repo": "automl",
-                "stars": 6479,
+                "stars": 6477,
                 "topics": [
                   "automl",
                   "efficientdet",
@@ -66,7 +66,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-26T06:23:18Z",
-                "open_issues": 2,
+                "open_issues": 4,
                 "owner": "obss",
                 "repo": "sahi",
                 "stars": 5619,
@@ -183,7 +183,7 @@
                 "open_issues": 115,
                 "owner": "mahyarnajibi",
                 "repo": "SNIPER",
-                "stars": 2691,
+                "stars": 2690,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:03:07.031Z"
@@ -1171,7 +1171,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:37:16.406Z",
+    "last_updated": "2026-11-28T22:11:14.584Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶 A curated list of Tiny Object Detection papers and related resources.",
