@@ -65,11 +65,11 @@
                 "id": 334412452,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T06:23:18Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-30T18:51:15Z",
+                "open_issues": 4,
                 "owner": "obss",
                 "repo": "sahi",
-                "stars": 5619,
+                "stars": 5620,
                 "topics": [
                   "coco",
                   "computer-vision",
@@ -111,7 +111,7 @@
                 "open_issues": 159,
                 "owner": "msracver",
                 "repo": "Deformable-ConvNets",
-                "stars": 4120,
+                "stars": 4121,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:03:07.031Z"
@@ -1057,7 +1057,7 @@
             "open_issues": 51,
             "owner": "VisDrone",
             "repo": "VisDrone-Dataset",
-            "stars": 2664,
+            "stars": 2667,
             "topics": []
           },
           "first_seen": "2026-08-29T00:03:07.031Z"
@@ -1171,7 +1171,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:12:29.069Z",
+    "last_updated": "2026-12-01T05:58:03.738Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶 A curated list of Tiny Object Detection papers and related resources.",
