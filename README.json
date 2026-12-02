@@ -66,10 +66,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-30T18:51:15Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "obss",
                 "repo": "sahi",
-                "stars": 5620,
+                "stars": 5625,
                 "topics": [
                   "coco",
                   "computer-vision",
@@ -944,7 +944,7 @@
                 "open_issues": 38,
                 "owner": "Media-Smart",
                 "repo": "vedadet",
-                "stars": 502,
+                "stars": 501,
                 "topics": [
                   "object-detection",
                   "pytorch",
@@ -1054,10 +1054,10 @@
             "language": null,
             "license": null,
             "last_commit": "2023-09-24T06:42:49Z",
-            "open_issues": 51,
+            "open_issues": 52,
             "owner": "VisDrone",
             "repo": "VisDrone-Dataset",
-            "stars": 2667,
+            "stars": 2668,
             "topics": []
           },
           "first_seen": "2026-08-29T00:03:07.031Z"
@@ -1171,7 +1171,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:58:03.738Z",
+    "last_updated": "2026-12-02T13:10:59.866Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶 A curated list of Tiny Object Detection papers and related resources.",
